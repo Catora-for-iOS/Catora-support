@@ -2,7 +2,7 @@
 
 **Simple Monthly Budgeting for iPhone, iPad and Mac**
 
-**Last updated:** 24 October 2026
+**Last updated:** 27 November 2026
 
 Catora is a personal budgeting and record-keeping app. It helps you record income, assign that money to categories, enter spending, plan future months, set savings goals, manage repeating payments and review spending trends. It does not connect to a bank or move real money.
 
@@ -43,7 +43,7 @@ Overview is the dashboard for the selected month.
 
 ### Summary figures
 
-- **Left to Spend from Budget** is the money currently available across categories, including balances carried forward from earlier months.
+- **Budget Remaining** is the money currently available across non-goal categories, including balances carried forward from earlier months. Goal savings are excluded.
 - **Left in Account** is all income received through the selected month minus all spending through that month.
 - **Assigned this month**, **Spent this month** and **Income this month** show activity within the selected month.
 - **Ready to Assign** is recorded income that has not yet been assigned to categories. For the current and future months it also reserves assignments already planned in later months.
